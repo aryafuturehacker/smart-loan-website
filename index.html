@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SmartLoan Finance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+    <h4>SMARTLOAN FINANCE</h4>
+    <h1>Easy Loans<br>For Every Dream</h1>
+    <p>Fast approval • Low interest • Trusted service</p>
+    <button onclick="openForm()">Apply Now</button>
+</section>
+
+<!-- ABOUT -->
+<section class="about">
+    <h2>Who We Are</h2>
+    <p>
+        SmartLoan Finance provides simple, transparent and affordable
+        loan solutions for individuals and businesses.  
+        Our goal is to make finance stress-free and accessible.
+    </p>
+</section>
+
+<!-- SERVICES -->
+<section class="services">
+    <h2>Our Loan Services</h2>
+
+    <div class="card">
+        <h3>Personal Loan</h3>
+        <p>Quick personal loans with minimal documentation.</p>
+    </div>
+
+    <div class="card">
+        <h3>Home Loan</h3>
+        <p>Affordable housing loans with flexible tenure.</p>
+    </div>
+
+    <div class="card">
+        <h3>Business Loan</h3>
+        <p>Grow your business with easy working capital.</p>
+    </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+    <div>15+<br>Years Trust</div>
+    <div>10,000+<br>Loans Approved</div>
+    <div>8%<br>Interest Starting</div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact">
+    <h2>Contact Us</h2>
+    <p>📞 9123456789</p>
+    <p>📧 smartloan@gmail.com</p>
+    <p>📍 Pune, India</p>
+</section>
+
+<!-- FORM -->
+<div id="loanForm" class="form-box">
+    <h2>Loan Application</h2>
+    <input type="text" placeholder="Full Name">
+    <input type="number" placeholder="Mobile Number">
+    <input type="number" placeholder="Loan Amount">
+    <select>
+        <option>Select Loan Type</option>
+        <option>Personal Loan</option>
+        <option>Home Loan</option>
+        <option>Business Loan</option>
+    </select>
+    <button>Submit</button>
+</div>
+
+<footer>
+    © 2026 SmartLoan Finance
+</footer>
+
+<script>
+function openForm() {
+    document.getElementById("loanForm").style.display = "block";
+}
+</script>
+
+</body>
+</html>
